@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Waveform bars inside the 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,47a3,3 0,0 1,6 0v14a3,3 0,0 1,-6 0zM40,39a3,3 0,0 1,6 0v30a3,3 0,0 1,-6 0zM51,31a3,3 0,0 1,6 0v46a3,3 0,0 1,-6 0zM62,41a3,3 0,0 1,6 0v26a3,3 0,0 1,-6 0zM72,48a3,3 0,0 1,6 0v12a3,3 0,0 1,-6 0z" />
+</vector>
